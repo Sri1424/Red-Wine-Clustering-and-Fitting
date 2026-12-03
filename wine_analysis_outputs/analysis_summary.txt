@@ -1,0 +1,35 @@
+Original rows: 1599
+Unique analysis rows: 1359
+Identical rows excluded: 240
+Alcohol-density correlation: -0.504995
+Selected k: 3
+Mean silhouette: 0.341287
+Linear intercept: 1.0056521445
+Linear slope: -0.0008580954
+Breusch-Pagan p-value: 1.2643382e-10
+Test prediction-interval coverage: 96.32%
+
+Regression performance (same holdout):
+    model  train_r2  test_r2  test_rmse  test_mae     train_aic
+   Linear  0.252604 0.263412   0.001623  0.001242 -10893.193874
+Quadratic  0.258560 0.269746   0.001616  0.001240 -10899.890854
+
+Cluster predictions (illustrative profiles):
+sample  alcohol  volatile acidity  sulphates  predicted_cluster  distance_to_centre
+    P1      9.2              0.75       0.50                  2            1.062515
+    P2     10.1              0.40       0.98                  1            0.328479
+    P3     11.2              0.40       0.75                  3            0.731514
+    P4     12.5              0.30       0.85                  3            1.455131
+    P5     10.4              0.85       0.45                  2            1.598825
+
+Fitting predictions (model-based intervals):
+ alcohol     mean  mean_se  mean_ci_lower  mean_ci_upper  obs_ci_lower  obs_ci_upper  hc3_mean_ci_lower  hc3_mean_ci_upper
+     9.0 0.997929 0.000081       0.997771       0.998088      0.994763      1.001095           0.997774           0.998084
+    10.0 0.997071 0.000053       0.996968       0.997174      0.993907      1.000235           0.996979           0.997164
+    11.0 0.996213 0.000055       0.996105       0.996321      0.993049      0.999377           0.996084           0.996342
+    12.0 0.995355 0.000085       0.995187       0.995523      0.992188      0.998522           0.995135           0.995575
+    13.0 0.994497 0.000125       0.994252       0.994742      0.991325      0.997669           0.994175           0.994819
+
+Repeated measurement profiles may represent separate wines; sensitivity results are saved.
+Clusters are exploratory chemical groupings, not verified wine-quality classes.
+Mean confidence intervals use HC3 robust standard errors in the figure; individual prediction intervals use classical OLS and are approximate.

@@ -1,0 +1,6 @@
+measure,count
+original rows,1599
+rows with missing or non-numeric values,0
+invalid complete rows,0
+identical rows removed,240
+analysis rows,1359
